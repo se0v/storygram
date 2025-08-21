@@ -1,0 +1,22 @@
+name: trainers_workspace
+
+packages:
+  - packages/**
+  - shared/**
+  - apps/**
+
+scripts:
+  bootstrap:
+    run: melos bootstrap
+
+  analyze:
+    run: melos exec -- dart analyze .
+
+  format:
+    run: melos exec -- dart format .
+
+  test:
+    run: melos exec -- flutter test
+
+  build_runner:
+    run: melos exec -- flutter pub run build_runner build --delete-conflicting-outputs
