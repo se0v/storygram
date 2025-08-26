@@ -1,0 +1,256 @@
+{
+  "language": "Русский",
+
+  "@ Common (общие)": {},
+  "commonBegin": "Начать",
+  "commonNext": "Далее",
+  "commonRegistration": "Зарегистрироваться",
+  "commonLogin": "Войти",
+  "commonSend": "Отправить",
+  "commonOk": "Ок",
+  "commonCancel": "Отмена",
+  "commonYes": "Да",
+  "commonNo": "Нет",
+  "commonReload": "Перезагрузить",
+  "commonContinue": "Продолжить",
+  "commonCompletion": "Завершить",
+  "commonDone": "Готово",
+  "commonSave": "Сохранить",
+  "commonReset": "Сбросить",
+  "commonApply": "Применить",
+  "commonRequestError": "Ошибка при выполнении запроса",
+  "commonLoadDataError": "Ошибка загрузки данных",
+  "commonTryAgain": "Повторить попытку",
+  "commonErrorTitle": "Ошибка",
+  "commonSomethingWrong": "Что-то пошло не так",
+  "commonLogout": "Выйти",
+  "commonDelete": "Удалить",
+  "commonDisable": "Выключить",
+  "commonAdd": "Добавить",
+  "commonConfirm": "Подтвердить",
+  "commonConfirmation": "Подтверждение",
+  "commonDate": "Дата",
+  "commonTime": "Время",
+  "commonExit": "Выйти",
+  "commonHoursShort": "ч",
+  "commonMinutesShort": "мин",
+  "commonSecondsShort": "сек",
+  "commonExitDialogTitle": "Выйти?",
+  "commonExitDialogComment": "Ваши последние изменения не будут сохранены",
+  "commonError" : "Ошибка",
+  "commonErrorLoadEvents" : "Ошибка загрузки событий",
+  "commonUnknowError" : "Неизвестная ошибка",
+  "commonErrorLoadClients": "Ошибка загрузки клиентов",
+  "commonNoneName" : "Без имени", 
+  "commonNext" : "Далее",
+  "commonDayPlural": "{count, plural, =0{{count} дней} =1{{count} день} =2{{count} дня} few{{count} дня} many{{count} дней} other{{count} дней}}",
+  "@commonDayPlural": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "commonDayShortPlural": "{count, plural, =0{{count} дн} =1{{count} д} =2{{count} дн} few{{count} дн} many{{count} дн} other{{count} дн}}",
+  "@commonDayShortPlural": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "commonHourPlural": "{count, plural, =0{{count} часов} =1{{count} час} =2{{count} часа} few{{count} часов} many{{count} часов} other{{count} часов}}",
+  "@commonHourPlural": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "commonHourShortPlural": "{count, plural, =0{{count} ч} =1{{count} ч} =2{{count} ч} few{{count} ч} many{{count} ч} other{{count} ч}}",
+  "@commonHourShortPlural": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "commonMinuteShortPlural": "{count, plural, =0{{count} мин} =1{{count} мин} =2{{count} мин} few{{count} мин} many{{count} мин} other{{count} мин}}",
+  "@commonMinuteShortPlural": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "commonYearPlural": "{count, plural, =0{{count} лет} =1{{count} год} =2{{count} года} few{{count} года} many{{count} лет} other{{count} лет}}",
+  "@commonYearPlural": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "commonYearShortPlural": "{count, plural, =0{{count} л} =1{{count} г} =2{{count} г} few{{count} г} many{{count} л} other{{count} л}}",
+  "@commonYearShortPlural": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "commonMonthPlural": "{count, plural, =0{{count} месяцев} =1{{count} месяц} =2{{count} месяца} few{{count} месяца} many{{count} месяцев} other{{count} месяцев}}",
+  "@commonMonthPlural": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "commonMonthShortPlural": "{count, plural, =0{{count}мес} =1{{count}мес} =2{{count}мес} few{{count}мес} many{{count}мес} other{{count}мес}}",
+  "@commonMonthShortPlural": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "commonWeekShortPlural": "{count, plural, =0{{count} нед} =1{{count} нед} =2{{count} нед} few{{count} нед} many{{count} нед} other{{count} нед}}",
+  "@commonWeekShortPlural": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+
+  "@ Settings (Настройки)" : {} ,
+  "settings": "Настройки",
+  "language": "Язык",
+  "dimensions" : "Единицы измерения",
+  "modes" : "Тема",
+  "currency" : "Валюта",
+  "marketing" : "Маркетинг",
+  "notifications" : "оповещение",
+  "deleteaccount":  "удалить аккаунт",
+
+  "@ Client (Клиент)" : {} ,
+  "clientToday": "Сегодня",
+  "clientTomorrow": "Завтра",
+  "clientHight": "Рост",
+  "clientWeight": "Вес",
+  "clientYears": "Лет",
+  "clientCalories": "Ккал",
+  "clientHeartRate": "Пульс",
+  "clientSteps": "Шагов",
+  "clientMeasurements": "Измерения",
+  "clientSeeHistory": "Подробнее",
+  "clientSeeAll": "Подробнее",
+  "clientTodayTrends": "Активность сегодня",
+  "clientNextEvent": "События",
+  "clientAddToEvent": "Пригласить",
+  "clientNoMeasureItems" : "Нет измерений",
+ 
+  "@ Dashboard (Дашбоард)" : {} ,
+  "dashbaordIncome" : "Доход",
+  "dashboardNoSalesYet": "Вы еще ничего не продали",
+  "dashboardIncomeExceeded": "Вы превысили доход за прошлый месяц на {percent}%",
+  "@dashboardIncomeExceeded": {
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "dashboardIncomeDown": "Доход снизился на {percent}% по сравнению с прошлым месяцем",
+  "@dashboardIncomeDown": {
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+
+  "faq" : "FAQ" ,  
+  "usd" :  "USD",  
+  
+  "dashbaordMore" : "Больше",
+  "dashboardNoEvent" : "Нет событий",
+  "dashboardEvents" : "События",
+  "dashboardCalendar" : "Календарь",
+  "dashboardCreateEvent" : "Создать события",
+  "dashboardClients" : "Клиенты",
+  "dashboardSeeAll" : "Смотреть все",
+  "dashboardNoClients"  : "Нет клиентов",
+  "dashboardNoName" : "Без имени",
+  "dashboardNoFaqItems" : "Нет разделов",  
+  "dashboardClientPlural": "{count, plural, =0{{count} клиентов} =1{{count} клиент} =2{{count} клиента} few{{count} клиента} many{{count} клиентов} other{{count} клиенты}}",
+  "@dashboardClientPlural": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "dashboardEventsPlural": "{count, plural, =0{{count} событий} =1{{count} событие} =2{{count} события} few{{count} событий} many{{count} событий} other{{count} события}}",
+  "@dashboardEventsPlural": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+
+  "@ Validation errors (ошибки валидации)": {},
+  "authEmail" : "Email",
+  "validationErrorShouldBeFilled": "Заполните поле",
+  "authForgotPasswordTitle": "Забыли пароль?",
+  "authPasswordsDoNotMatch": "Пароли не совпадают",
+  "authCreateAccount": "Создать аккаунт",
+  "authRegistrationTitle": "Регистрация",
+  "authEmailNotExist": "E-mail не зарегистрирован",
+  "authInvalidPassword": "Пароль неверный",
+  "authEmailExists": "E-mail уже зарегистрирован",
+  "authPasswordLabel": "Пароль",
+ 
+  "authNewPasswordLabel": "Новый пароль",
+  "authPasswordVerifyLabel" : "Повторите пароль",
+  "resetPassword": "Сбросить пароль",
+  "resetPasswordTitle": "Введите пароль использованный при регистрации",
+  "resetPasswordPopUp": "Сообщение с инструкциями и ссылкой для сброса пароля отправлено на вашу электронную почту",
+  "resetPasswordPopUpTitle": "Сброс пароля",
+  "resetPasswordPopUpButton": "Понятно",
+  "incorrectEmail": "Введите корректный адрес электронной почты",
+  "authShortPassword": "Пароль должен содержать не менее 8 символов",
+  "authInvalidCredentials" : "Неверный email или пароль.Проверьте введённые данные",
+  "newPassword": "Ввести новый пароль",
+  "uppercaseOrLowercaseLetter" : "Пароль должен содержать хотя бы одну заглавную и одну строчную букву",
+  "specialChar" : "Пароль должен содержать хотя бы один специальный символ (например, !@#$%^&*)",
+
+    "@ Client (Клиент)" : {} ,
+  "clientToday": "Сегодня",
+  "clientTomorrow": "Завтра",
+  "clientHight": "Рост",
+  "clientWeight": "Вес",
+  "clientYears": "Лет",
+  "clientCalories": "Ккал",
+  "clientHeartRate": "Пульс",
+  "clientPulse": "Пульс",
+  "clientSteps": "Шагов",
+  "clientMeasurements": "Измерения",
+  "clientSeeHistory": "Подробнее",
+  "clientSeeAll": "Подробнее",
+  "clientTodayTrends": "Активность сегодня",
+  "clientNextEvent": "События",
+  "clientAddToEvent": "Пригласить",
+  "clientNoMeasureItems" : "Нет измерений",
+  "clientProducts" : "Продукты",
+  "clientPulseFit" : "ПульсФит",
+  "clientIndividualProgram" : "Индивидуальная программа",
+  "clientTastyTrack" : "ТейстиТрек",
+  "clientHeartRateByDay" : "Пульс в течение дня",
+  "clientSave" : "Сохранить",
+  "clientEnterperiod" : "Выберите дату",
+  "clientIndividualMealPlan" : "Индивидульный план",
+
+   "@ Profile (Профайл)" : {} ,
+   "fullName": "Полное имя",
+   "email" :  "E-mail",
+   "phoneNumber": "Телефон",
+   "dateofbirth" : "Дата рождения",
+   "aboutyou":   "О тебе",
+   "cityCountry" : "Город, страна",
+   "male" : "Мужчина",
+   "female" :  "Женщина",
+   "camera" :  "Камера",
+   "gallery":  "Галерея",
+   "profile" : "Профиль",
+   "step"  : "Шаг",
+   "personalInfo" : "Персональные данные",
+   "education" :  "Образование",
+   "address" : "Адрес",
+   "experience" : "Опыт",
+   "achievements" : "Достижения",
+   "seasonpass" : "Абонементы",
+   "addinitionalinformation" : "Дополнительная информация",
+   "skills" :  "Навыки",
+   "termsAndConditionsTitle" : "Условия",
+   "termsAndConditionsBody": "Пользовательские условия",
+   "education" : "Образование"
+}
