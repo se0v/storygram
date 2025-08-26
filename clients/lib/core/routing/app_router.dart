@@ -5,8 +5,6 @@ import 'package:clients/core/sources/local/local_source.dart';
 import 'package:clients/features/dashboard/dashboard_screen.dart';
 import 'package:clients/features/welcome/presentation/welcome_screen.dart';
 
-import 'package:flutter/material.dart';
-
 part 'app_router.gr.dart';
 
 @AutoRouterConfig()
@@ -15,11 +13,12 @@ class AppRouter extends _$AppRouter {
 
   @override
   List<AutoRoute> get routes => [
-        CustomRoute(
-          page: WelcomeRoute.page,
-          path: '/welcome',
-          transitionsBuilder: TransitionsBuilders.fadeIn,
-        ),
+        // CustomRoute(
+        //   page: WelcomeRoute.page,
+        //   path: '/welcome',
+        //   transitionsBuilder: TransitionsBuilders.fadeIn,
+        //   initial: true,
+        // ),
         CustomRoute(
           page: DashboardRoute.page,
           path: '/dashboard',

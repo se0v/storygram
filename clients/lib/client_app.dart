@@ -10,10 +10,10 @@ class ClientsApp extends StatefulWidget {
   const ClientsApp({super.key});
 
   @override
-  State<ClientsApp> createState() => _ClientsAppState();
+  State<ClientsApp> createState() => _TrainersAppState();
 }
 
-class _ClientsAppState extends State<ClientsApp> {
+class _TrainersAppState extends State<ClientsApp> {
   late final AppRouter _appRouter;
 
   @override
@@ -22,37 +22,25 @@ class _ClientsAppState extends State<ClientsApp> {
     _appRouter = AppRouter();
   }
 
-  SystemUiOverlayStyle _getSystemOverlayStyle(ThemeMode themeMode) =>
-      themeMode == ThemeMode.dark
-          ? SystemUiOverlayStyle.light
-          : SystemUiOverlayStyle.dark;
-
   @override
-  Widget build(BuildContext context) => BlocScope(
-        child: LocaleProvider(
-          builder: (context, settingsState) {
-            final themeMode = ThemeMode.light;
-
-            return AnnotatedRegion<SystemUiOverlayStyle>(
-              value: _getSystemOverlayStyle(themeMode),
-              child: MediaQuery(
-                data: MediaQuery.of(context)
-                    .copyWith(textScaler: TextScaler.noScaling),
-                child: MaterialApp.router(
-                  title: 'Taylor Fit',
-                  debugShowCheckedModeBanner: true,
-                  theme: AppTheme.lightTheme,
-                  darkTheme: AppTheme.darkTheme,
-                  themeMode: themeMode,
-                  supportedLocales: AppLocalizations.supportedLocales,
-                  localizationsDelegates:
-                      AppLocalizations.localizationsDelegates,
-                  routerConfig: _appRouter.config(),
-                ),
+  Widget build(BuildContext context) => AnnotatedRegion<SystemUiOverlayStyle>(
+        value: SystemUiOverlayStyle.dark,
+        child: MediaQuery(
+          data:
+              MediaQuery.of(context).copyWith(textScaler: TextScaler.noScaling),
+          child: BlocScope(
+            child: LocaleProvider(
+              child: MaterialApp.router(
+                title: 'Tailor Fit',
+                theme: AppTheme.lightTheme,
+                darkTheme: AppTheme.darkTheme,
+                themeMode: ThemeMode.system,
+                supportedLocales: AppLocalizations.supportedLocales,
+                localizationsDelegates: AppLocalizations.localizationsDelegates,
+                routerConfig: _appRouter.config(),
               ),
-            );
-          },
-          child: const SizedBox.shrink(),
+            ),
+          ),
         ),
       );
 }

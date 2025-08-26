@@ -1,14 +1,10 @@
 import 'package:clients/core/l10n/app_localizations.dart';
 import 'package:flutter/material.dart';
-import 'package:flutter/src/services/system_chrome.dart';
 
 class LocaleProvider extends StatefulWidget {
   const LocaleProvider({
     required this.child,
     super.key,
-    required AnnotatedRegion<SystemUiOverlayStyle> Function(
-            dynamic context, dynamic settingsState)
-        builder,
   });
 
   static const List<Locale> supportedLocales =
